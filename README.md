@@ -33,6 +33,9 @@ Full-stack developer at **[Aquiden](https://github.com/Aquiden-Official)**, buil
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-#### GitHub stats
+#### 2026 so far
 
-![stats](https://github-readme-stats.vercel.app/api?username=uwef321&show_icons=true&theme=transparent&count_private=true&hide_border=true)
+![Contributions](https://img.shields.io/badge/Contributions-3%2C700%2B-2ea44f?style=for-the-badge&logo=github&logoColor=white)
+![Commits](https://img.shields.io/badge/Commits_(Account_project)-896_this_month-2ea44f?style=for-the-badge&logo=git&logoColor=white)
+
+**3,700+ contributions in 2026**, mostly in private company repositories.
