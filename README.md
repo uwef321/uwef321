@@ -9,14 +9,6 @@ Building accounting, inventory and pharmacy software for businesses in Nepal</p>
 
 <br>
 
-### Current work
-
-- **Account**: accounting, inventory and billing with BS/AD dates, in English and Nepali
-- **Pharmacy**: pharmacy management
-- **English Council**
-
-<br>
-
 ### Tech stack
 
 <table>
